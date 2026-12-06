@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms spintronic_mram_register_reentrancy_blocked
+#print axioms spintronic_mram_register_underpaid_rejected
+#print axioms spintronic_mram_register_zero_owner_rejected
+#print axioms spintronic_mram_register_mint_preserves_cap
+#print axioms spintronic_mram_register_mint_conserves_supply_diff
+end LeanVerify
